@@ -1,0 +1,49 @@
+name: 機能追加・改善を依頼する
+description: 新機能や使い勝手、デザインの改善を依頼する場合
+title: "[改善] "
+body:
+  - type: markdown
+    attributes:
+      value: "分かる範囲でご記入ください。個人情報、認証情報、実際のお子さまの写真などは含めないでください。"
+  - type: textarea
+    id: problem
+    attributes:
+      label: "誰が、どんなときに困っていますか？"
+      placeholder: "現在の操作と、改善したい理由を教えてください。"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: "どう使えるようにしたいですか？"
+      placeholder: "どこで何をすると、どうなるのが理想ですか？"
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: "完了の判断基準"
+      placeholder: "例）設定を変更すると一覧に反映され、再起動後も維持される。"
+    validations:
+      required: false
+  - type: input
+    id: scope
+    attributes:
+      label: "対象の画面・環境"
+      placeholder: "画面名、対象OS、端末、URLなど"
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "参考画像・資料"
+      placeholder: "画像はこの欄に貼り付けるかドラッグしてください。参考URLや個人情報を除いたログも歓迎です。"
+    validations:
+      required: false
+  - type: textarea
+    id: limits
+    attributes:
+      label: "影響・期限・制約"
+      placeholder: "困っている範囲、希望日とその理由、変更してほしくない点があれば記入してください。"
+    validations:
+      required: false
