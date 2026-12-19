@@ -1,0 +1,42 @@
+name: 調査・資料作成・その他の作業
+description: 調査、ドキュメント整備、保守などを依頼する場合
+title: "[作業] "
+body:
+  - type: markdown
+    attributes:
+      value: "分かる範囲でご記入ください。個人情報、認証情報、実際のお子さまの写真などは含めないでください。"
+  - type: textarea
+    id: task
+    attributes:
+      label: "依頼内容と目的"
+      placeholder: "何を、なぜ行いたいですか？"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "欲しい成果物・完了の条件"
+      placeholder: "例）選択肢を比較し、推奨案と理由をIssueにまとめる。"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: "対象範囲"
+      placeholder: "対象ファイルや調査範囲、対象外にしたい内容など"
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "参考画像・資料"
+      placeholder: "画像はこの欄に貼り付けるかドラッグしてください。参考URLや個人情報を除いたログも歓迎です。"
+    validations:
+      required: false
+  - type: textarea
+    id: limits
+    attributes:
+      label: "影響・期限・制約"
+      placeholder: "困っている範囲、希望日とその理由、変更してほしくない点があれば記入してください。"
+    validations:
+      required: false

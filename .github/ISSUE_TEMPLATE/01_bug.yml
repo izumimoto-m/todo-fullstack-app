@@ -1,0 +1,56 @@
+name: 不具合を報告する
+description: 期待した動作と実際の動作が異なる場合
+title: "[不具合] "
+body:
+  - type: markdown
+    attributes:
+      value: "分かる範囲でご記入ください。個人情報、認証情報、実際のお子さまの写真などは含めないでください。"
+  - type: input
+    id: location
+    attributes:
+      label: "どこで発生しましたか？"
+      placeholder: "画面名、操作、対象の機能やURL"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "実際に起きたこと"
+      placeholder: "どのような状態になったか、表示されたエラーなど"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "期待する動作"
+      placeholder: "どの状態になれば解決ですか？"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "再現手順と頻度"
+      placeholder: "1. …を開く\n2. …を選ぶ\n3. …が発生する\n頻度（毎回・時々・一度だけ）。手順が不明なら直前の操作だけでも構いません。"
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: "利用環境"
+      placeholder: "端末名、OS、ブラウザ、アプリのバージョン・ビルド番号など"
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "参考画像・資料"
+      placeholder: "画像はこの欄に貼り付けるかドラッグしてください。参考URLや個人情報を除いたログも歓迎です。"
+    validations:
+      required: false
+  - type: textarea
+    id: limits
+    attributes:
+      label: "影響・期限・制約"
+      placeholder: "困っている範囲、希望日とその理由、変更してほしくない点があれば記入してください。"
+    validations:
+      required: false
